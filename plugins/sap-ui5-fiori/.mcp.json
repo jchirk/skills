@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "ui5": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--package=@ui5/mcp-server@0.3.3",
+        "ui5mcp"
+      ],
+      "startup_timeout_sec": 120
+    },
+    "fiori": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--package=@sap-ux/fiori-mcp-server@1.18.4",
+        "fiori-mcp"
+      ],
+      "startup_timeout_sec": 120
+    }
+  }
+}

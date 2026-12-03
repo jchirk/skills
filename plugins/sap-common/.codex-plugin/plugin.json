@@ -1,0 +1,7 @@
+{
+  "name": "sap-common",
+  "version": "0.0.1",
+  "description": "Plug-in Codex pour les outils communs aux projets SAP.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

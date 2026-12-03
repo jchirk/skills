@@ -1,0 +1,33 @@
+{
+  "name": "sap-developer-toolkit",
+  "plugins": [
+    {
+      "name": "sap-common",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sap-common"
+      }
+    },
+    {
+      "name": "sap-abap",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sap-abap"
+      }
+    },
+    {
+      "name": "sap-ui5-fiori",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sap-ui5-fiori"
+      }
+    },
+    {
+      "name": "sap-cap",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sap-cap"
+      }
+    }
+  ]
+}

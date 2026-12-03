@@ -1,0 +1,119 @@
+[
+  {
+    "name": "cap-developer",
+    "type": "skill",
+    "repository": "https://github.com/capire/skills",
+    "upstream_path": "skills/cap-developer",
+    "ref": "7beba238bd5abff21f687eb51508d82c9084ff4d",
+    "license": "Apache-2.0",
+    "integrated": "2026-12-03",
+    "plugin": "sap-cap",
+    "local_path": "plugins/sap-cap/skills/cap-developer",
+    "changes": "Preserve references, omit upstream evals, adapt orchestration and tool approval wording.",
+    "dependencies": [],
+    "update": "Review the new revision or published npm package, update the local copy or pin."
+  },
+  {
+    "name": "ui5-best-practices-accessibility",
+    "type": "skill",
+    "repository": "https://github.com/UI5/plugins-coding-agents",
+    "upstream_path": "plugins/ui5/skills/ui5-best-practices-accessibility",
+    "ref": "77fece677395b4a1a2ec901f91a426ba6783211a",
+    "license": "Apache-2.0",
+    "integrated": "2026-12-03",
+    "plugin": "sap-ui5-fiori",
+    "local_path": "plugins/sap-ui5-fiori/skills/ui5-best-practices-accessibility",
+    "changes": "Preserve references, omit upstream evals, replace client-specific syntax.",
+    "dependencies": [],
+    "update": "Review the new revision or published npm package, update the local copy or pin."
+  },
+  {
+    "name": "ui5",
+    "type": "mcp",
+    "repository": "https://github.com/UI5/mcp-server",
+    "upstream_path": "bin/ui5mcp.js",
+    "ref": "0.3.3",
+    "license": "Apache-2.0",
+    "integrated": "2026-12-03",
+    "plugin": "sap-ui5-fiori",
+    "local_path": "plugins/sap-ui5-fiori/.mcp.json",
+    "changes": "Pinned npm launch.",
+    "dependencies": [
+      "Node.js",
+      "npx"
+    ],
+    "update": "Review the new revision or published npm package, update the local copy or pin.",
+    "npm": "@ui5/mcp-server"
+  },
+  {
+    "name": "cds",
+    "type": "mcp",
+    "repository": "https://github.com/cap-js/mcp-server",
+    "upstream_path": "index.js",
+    "ref": "0.1.0",
+    "license": "Apache-2.0",
+    "integrated": "2026-12-03",
+    "plugin": "sap-cap",
+    "local_path": "plugins/sap-cap/.mcp.json",
+    "changes": "Pinned npm launch with CPU-only ONNX install.",
+    "dependencies": [
+      "Node.js",
+      "npx"
+    ],
+    "update": "Review the new revision or published npm package, update the local copy or pin.",
+    "npm": "@cap-js/mcp-server"
+  },
+  {
+    "name": "hana-cli",
+    "type": "mcp",
+    "repository": "https://github.com/SAP-samples/hana-developer-cli-tool-example",
+    "upstream_path": "mcp-server/build/index.js",
+    "ref": "4.202609.0",
+    "license": "SEE LICENSE IN LICENSE",
+    "integrated": "2026-12-03",
+    "plugin": "sap-cap",
+    "local_path": "plugins/sap-cap/.mcp.json",
+    "changes": "Bundled pinned npm launch. No package code redistributed.",
+    "dependencies": [
+      "Node.js",
+      "npx",
+      "HANA account for database operations"
+    ],
+    "update": "Review the new revision or published npm package, update the local copy or pin.",
+    "npm": "hana-cli"
+  },
+  {
+    "name": "fiori",
+    "type": "mcp",
+    "repository": "https://github.com/SAP/open-ux-tools",
+    "upstream_path": "packages/fiori-mcp-server",
+    "ref": "1.18.4",
+    "license": "Apache-2.0",
+    "integrated": "2026-12-03",
+    "plugin": "sap-ui5-fiori",
+    "local_path": "plugins/sap-ui5-fiori/.mcp.json",
+    "changes": "Bundled pinned npm launch.",
+    "dependencies": [
+      "Node.js",
+      "npx"
+    ],
+    "update": "Review the new revision or published npm package, update the local copy or pin.",
+    "npm": "@sap-ux/fiori-mcp-server"
+  },
+  {
+    "name": "sap-docs",
+    "type": "mcp",
+    "repository": "https://github.com/marianfoo/mcp-sap-docs",
+    "upstream_path": "README.md",
+    "ref": "7d1f455c4920e7c4a3c5cb05efe1c2e44a56a05d",
+    "license": "Apache-2.0; hosted endpoint only",
+    "integrated": "2026-12-03",
+    "plugin": "sap-common",
+    "local_path": "plugins/sap-common/.mcp.json",
+    "changes": "Documented public endpoint, bundled.",
+    "dependencies": [
+      "Approved HTTPS access"
+    ],
+    "update": "Review the new revision or published npm package, update the local copy or pin."
+  }
+]

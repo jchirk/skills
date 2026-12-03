@@ -1,0 +1,7 @@
+{
+  "name": "sap-cap",
+  "version": "0.0.1",
+  "description": "Plug-in Codex pour le développement SAP CAP, Node.js, Java et BTP.",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

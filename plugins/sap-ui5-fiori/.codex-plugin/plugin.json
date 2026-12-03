@@ -1,0 +1,7 @@
+{
+  "name": "sap-ui5-fiori",
+  "version": "0.0.1",
+  "description": "Plug-in Codex pour le développement SAPUI5 et SAP Fiori.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

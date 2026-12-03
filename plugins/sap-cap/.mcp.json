@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "cds": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--package=@cap-js/mcp-server@0.1.0",
+        "cds-mcp"
+      ],
+      "startup_timeout_sec": 120,
+      "env": {
+        "ONNXRUNTIME_NODE_INSTALL": "skip"
+      }
+    },
+    "hana-cli": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "--package=hana-cli@4.202609.0",
+        "hana-cli-mcp"
+      ],
+      "startup_timeout_sec": 120
+    }
+  }
+}
