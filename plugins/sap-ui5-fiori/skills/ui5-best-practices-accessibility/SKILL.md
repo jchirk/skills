@@ -75,3 +75,7 @@ For each gap found:
 
 Group findings by topic, critical/serious first within each group. End with a summary count by impact level.
 If no gaps are found, say so.
+
+## Provenance
+
+Adapted from [UI5/plugins-coding-agents](https://github.com/UI5/plugins-coding-agents/blob/77fece677395b4a1a2ec901f91a426ba6783211a/plugins/ui5/skills/ui5-best-practices-accessibility/SKILL.md) at commit `77fece677395b4a1a2ec901f91a426ba6783211a`. Licensed under Apache-2.0.

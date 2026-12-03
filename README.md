@@ -1,13 +1,15 @@
 # SAP Developer Toolkit
 
-Le catalogue Codex `sap-developer-toolkit` réunit quatre plug-ins installables indépendamment. Ils sont en version `0.0.1` jusqu’à la première publication.
+Le catalogue Codex `sap-developer-toolkit` réunit quatre plug-ins installables indépendamment.
 
 | Plug-in | Contenu | MCP inclus |
 |---|---|---|
-| `sap-common` | Recherche documentaire, Clean Core, choix d’architecture et diagnostic | SAP Docs |
-| `sap-abap` | ABAP SQL, transactions et tests, CDS, RAP et Gateway | Aucun |
-| `sap-ui5-fiori` | Adaptation Projects, développement UI5/Fiori et accessibilité | UI5 et Fiori officiels |
-| `sap-cap` | CAP Node.js et Java, CDS, intégration et exploitation | CAP officiel et hana-cli |
+| `sap-common` | Skills SAP AI Core et Clean Core | SAP Docs, API Hub, Road Map Explorer et SAP Notes/KBA |
+| `sap-abap` | MCP spécialisé ABAP/RAP | ABAP MCP |
+| `sap-ui5-fiori` | 29 skills du dépôt officiel UI5 et 2 skills SAP Fiori | UI5 et Fiori officiels |
+| `sap-cap` | Les dix skills du dépôt officiel CAP | CAP officiel et hana-cli |
+
+Les quatre plug-ins sont distribués en version `0.0.1`. Les skills qui utilisent des scripts ou des exemples de code séparés renvoient à leur dépôt source.
 
 ## Installer dans Codex
 

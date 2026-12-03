@@ -2,6 +2,56 @@
   "mcpServers": {
     "sap-docs": {
       "url": "https://mcp-sap-docs.marianzeis.de/mcp"
+    },
+    "sap-api-hub-mcp": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "sap-api-hub-mcp@0.1.6"
+      ],
+      "env_vars": [
+        "AUTH_METHOD",
+        "SAP_USERNAME",
+        "SAP_PASSWORD",
+        "PFX_PATH",
+        "PFX_PASSPHRASE",
+        "HEADFUL"
+      ],
+      "startup_timeout_sec": 120
+    },
+    "sap-roadmap-mcp": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "sap-roadmap-mcp@0.1.4"
+      ],
+      "env_vars": [
+        "AUTH_METHOD",
+        "SAP_USERNAME",
+        "SAP_PASSWORD",
+        "PFX_PATH",
+        "PFX_PASSPHRASE",
+        "HEADFUL",
+        "SAP_SSO_STORAGE_STATE"
+      ],
+      "startup_timeout_sec": 120
+    },
+    "sap-note-search-mcp": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "sap-note-search-mcp@0.3.11"
+      ],
+      "env_vars": [
+        "AUTH_METHOD",
+        "SAP_USERNAME",
+        "SAP_PASSWORD",
+        "PFX_PATH",
+        "PFX_PASSPHRASE",
+        "HEADFUL",
+        "SAP_SSO_STORAGE_STATE"
+      ],
+      "startup_timeout_sec": 120
     }
   }
 }

@@ -107,3 +107,7 @@ runtime-specific reference files for details).
 Runtime-specific lifecycle and API caveats live in the respective reference file.
 
 Use the project’s pinned tools when available. Ask before installing global tools or deploying to SAP systems.
+
+## Provenance
+
+Adapted from [capire/skills](https://github.com/capire/skills/blob/7beba238bd5abff21f687eb51508d82c9084ff4d/skills/cap-developer/SKILL.md) at commit `7beba238bd5abff21f687eb51508d82c9084ff4d`. Licensed under Apache-2.0.

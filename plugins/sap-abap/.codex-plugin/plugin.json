@@ -2,5 +2,5 @@
   "name": "sap-abap",
   "version": "0.0.1",
   "description": "Plug-in Codex pour le développement SAP ABAP.",
-  "skills": "./skills/"
+  "mcpServers": "./.mcp.json"
 }

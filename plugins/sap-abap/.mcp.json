@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "abap": {
+      "url": "https://mcp-abap.marianzeis.de/mcp"
+    }
+  }
+}
